@@ -126,10 +126,16 @@ input::-webkit-inner-spin-button {
     grid-template-columns: 1fr 1fr;
     padding: 40px;
     column-gap: 48px;
+    align-items: stretch;
+  }
+
+  .results-card {
+    margin-top: 0;
+    height: 100%;
   }
 
   .amount-display {
-    font-size: 48px;
+    font-size: 32px;
   }
 }
 
