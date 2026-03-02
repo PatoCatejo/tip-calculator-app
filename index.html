@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Tip calculator app</title>
+  </head>
+  <body>
+    <main>
+      <img src="./images/logo.svg" alt="Splitter logo" class="logo" />
+
+      <form class="calculator-container" id="tip-form">
+        <section class="input-section">
+          <div class="input-group">
+            <label for="bill-input">Bill</label>
+            <div class="input-wrapper">
+              <img src="./images/icon-dollar.svg" alt="" aria-hidden="true" />
+              <input
+                type="number"
+                id="bill-input"
+                placeholder="0"
+                step="0.01"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="tip-selection">
+            <label>Select Tip %</label>
+            <div class="tip-grid">
+              <button type="button" class="tip-btn" data-percentage="5">
+                5%
+              </button>
+              <button type="button" class="tip-btn" data-percentage="10">
+                10%
+              </button>
+              <button type="button" class="tip-btn" data-percentage="15">
+                15%
+              </button>
+              <button type="button" class="tip-btn" data-percentage="25">
+                25%
+              </button>
+              <button type="button" class="tip-btn" data-percentage="50">
+                50%
+              </button>
+              <input
+                type="number"
+                id="custom-tip"
+                placeholder="Custom"
+                class="custom-input"
+              />
+            </div>
+          </div>
+
+          <div class="input-group">
+            <div class="label-header">
+              <label for="people-input">Number of People</label>
+              <span class="error-message" id="error-msg">Can't be zero</span>
+            </div>
+            <div class="input-wrapper">
+              <img
+                src="./images/icon-person.svg"
+                alt="person icon"
+                aria-hidden="true"
+              />
+              <input type="number" id="people-input" placeholder="0" required />
+            </div>
+          </div>
+        </section>
+
+        <section class="results-card">
+          <div class="results-data">
+            <div class="result-row">
+              <div class="result-label">
+                <p class="title">Tip Amount</p>
+                <p class="subtitle">/ person</p>
+              </div>
+              <p class="amount-display">$<span id="tip-amount">0.00</span></p>
+            </div>
+          </div>
+
+          <div class="result-row">
+            <div class="result-label">
+              <p class="title">Total</p>
+              <p class="subtitle">/ person</p>
+            </div>
+            <p class="amount-display">$<span id="total-amount">0.00</span></p>
+          </div>
+
+          <button type="reset" id="reset-btn" disabled>RESET</button>
+        </section>
+      </form>
+    </main>
+  </body>
+  <script src="./script.js"></script>
+</html>
